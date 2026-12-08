@@ -15,8 +15,8 @@
 
 - [下载 Windows 试玩版](https://github.com/Haonan-123-zc/unity-demo/releases/download/rotating-bartending-v0.1.0-demo1205/Rotating-Bartending-Windows-1205.rar)
 - [下载玩法演示视频](https://github.com/Haonan-123-zc/unity-demo/releases/download/rotating-bartending-v0.1.0-demo1205/Rotating-Bartending-Gameplay.mp4)
-- [查看项目说明](https://github.com/Haonan-123-zc/unity-demo/tree/projects/rotating-bartending)
-- [阅读完整策划案](https://github.com/Haonan-123-zc/unity-demo/blob/projects/rotating-bartending/docs/game-design.md)
+- [查看项目说明](https://github.com/Haonan-123-zc/unity-demo/tree/feature/rotating-bartending)
+- [阅读完整策划案](https://github.com/Haonan-123-zc/unity-demo/blob/feature/rotating-bartending/docs/game-design.md)
 - [打开 Release 页面](https://github.com/Haonan-123-zc/unity-demo/releases/tag/rotating-bartending-v0.1.0-demo1205)
 
 ### 运行方式
